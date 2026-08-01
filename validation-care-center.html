@@ -1,0 +1,357 @@
+<!DOCTYPE html><html class="scroll-smooth" lang="en" style=""><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>Amour | Your Safe Space</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&amp;family=Plus+Jakarta+Sans:wght@400;600;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .cursor-heart { cursor: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="%23ffd1dc" stroke="%2378555e" stroke-width="2"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>'), auto; }
+        
+        @keyframes float {
+            0% { transform: translateY(0px); }
+            50% { transform: translateY(-10px); }
+            100% { transform: translateY(0px); }
+        }
+        .animate-float { animation: float 4s ease-in-out infinite; }
+
+        .glass-card {
+            background: rgba(254, 252, 207, 0.8);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.4);
+        }
+        
+        .aura-bg {
+            background: radial-gradient(circle at 20% 30%, #ffd1dc 0%, transparent 40%),
+                        radial-gradient(circle at 80% 70%, #cae8e8 0%, transparent 40%),
+                        #fefccf;
+        }
+
+        .compliment-enter {
+            animation: scaleIn 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards;
+        }
+
+        @keyframes scaleIn {
+            from { opacity: 0; transform: scale(0.9) translateY(20px); }
+            to { opacity: 1; transform: scale(1) translateY(0); }
+        }
+    </style>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-surface-variant": "#4f4446",
+                        "primary-container": "#ffd1dc",
+                        "surface-variant": "#e6e5b9",
+                        "surface-container-low": "#f8f6c9",
+                        "on-tertiary-fixed": "#022020",
+                        "surface-dim": "#dedcb1",
+                        "error": "#ba1a1a",
+                        "on-surface": "#1d1d03",
+                        "primary-fixed": "#ffd9e2",
+                        "on-background": "#1d1d03",
+                        "on-secondary-fixed": "#191b29",
+                        "inverse-surface": "#323214",
+                        "secondary-container": "#e1e1f5",
+                        "outline": "#817476",
+                        "tertiary": "#476364",
+                        "inverse-primary": "#e7bbc6",
+                        "on-secondary-fixed-variant": "#444655",
+                        "on-primary": "#ffffff",
+                        "secondary-fixed": "#e1e1f5",
+                        "surface-container-highest": "#e6e5b9",
+                        "primary": "#78555e",
+                        "primary-fixed-dim": "#e7bbc6",
+                        "surface-tint": "#78555e",
+                        "on-primary-fixed": "#2d141c",
+                        "surface-container": "#f2f0c4",
+                        "on-tertiary-fixed-variant": "#304b4c",
+                        "tertiary-fixed": "#cae8e8",
+                        "on-primary-container": "#7a5761",
+                        "surface-bright": "#fefccf",
+                        "on-tertiary": "#ffffff",
+                        "surface": "#fefccf",
+                        "error-container": "#ffdad6",
+                        "tertiary-container": "#c4e3e3",
+                        "background": "#fefccf",
+                        "on-secondary-container": "#626374",
+                        "on-secondary": "#ffffff",
+                        "outline-variant": "#d3c3c5"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "1rem",
+                        "lg": "2rem",
+                        "xl": "3rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "gutter": "24px",
+                        "stack-sm": "12px",
+                        "stack-lg": "64px",
+                        "margin-mobile": "20px",
+                        "stack-md": "32px",
+                        "unit": "8px",
+                        "container-max": "1100px"
+                    },
+                    "fontFamily": {
+                        "body-md": ["Plus Jakarta Sans"],
+                        "label-caps": ["Plus Jakarta Sans"],
+                        "body-lg": ["Plus Jakarta Sans"],
+                        "display-lg": ["Playfair Display"],
+                        "headline-md": ["Playfair Display"],
+                        "display-mobile": ["Playfair Display"]
+                    },
+                    "fontSize": {
+                        "body-md": ["16px", {"lineHeight": "1.5", "fontWeight": "400"}],
+                        "label-caps": ["12px", {"lineHeight": "1.0", "letterSpacing": "0.1em", "fontWeight": "600"}],
+                        "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                        "display-lg": ["48px", {"lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "headline-md": ["24px", {"lineHeight": "1.4", "fontWeight": "600"}],
+                        "display-mobile": ["32px", {"lineHeight": "1.2", "fontWeight": "700"}]
+                    }
+                },
+            },
+        }
+    </script>
+</head>
+<body class="aura-bg min-h-screen font-body-md text-on-surface cursor-heart selection:bg-primary-container overflow-x-hidden">
+<!-- TopNavBar -->
+<nav class="fixed top-0 left-0 right-0 z-50 flex justify-between items-center px-gutter py-unit rounded-full mt-4 mx-auto w-[90%] max-w-container-max bg-surface/80 backdrop-blur-xl border border-white/40 shadow-xl">
+<div class="font-display-mobile text-display-mobile text-primary-container drop-shadow-sm">Mi Amor</div>
+<div class="hidden md:flex gap-stack-md">
+<a class="text-on-surface-variant hover:text-primary transition-colors font-body-md text-body-md hover:scale-105 transition-transform duration-300" href="index.html">Home</a>
+
+<a class="text-on-surface-variant hover:text-primary transition-colors font-body-md text-body-md hover:scale-105 transition-transform duration-300" href="validation-care-center.html">Love Notes</a>
+<a class="text-primary font-bold border-b-2 border-primary-container pb-1 font-body-md text-body-md hover:scale-105 transition-transform duration-300" href="system-report-flaw-finder.html">Wishes</a>
+</div>
+<button class="text-primary hover:scale-110 active:scale-95 transition-all">
+<span class="material-symbols-outlined" style="font-variation-settings: &quot;FILL&quot; 1;">favorite</span>
+</button>
+</nav>
+<main class="pt-32 pb-stack-lg px-margin-mobile max-w-container-max mx-auto space-y-stack-lg">
+<!-- Section 1: Validation Engine -->
+<section class="flex flex-col items-center text-center space-y-stack-md relative">
+<div class="absolute -top-12 -left-4 opacity-30 animate-pulse">
+<span class="material-symbols-outlined text-4xl text-primary-container">flare</span>
+</div>
+<header class="max-w-2xl mx-auto space-y-2">
+<span class="font-label-caps text-label-caps text-tertiary uppercase tracking-widest">Mood Booster</span>
+<h1 class="font-display-lg text-display-lg text-primary">Having a Tough Time?</h1>
+</header>
+<div class="relative group">
+<button class="relative z-10 bg-primary-container text-on-primary-container font-bold px-12 py-8 rounded-full text-2xl shadow-[0_8px_32px_0_rgba(255,209,220,0.6)] hover:shadow-[0_12px_48px_0_rgba(255,209,220,0.8)] hover:scale-105 active:scale-95 transition-all duration-300 border-2 border-white/50" id="validation-btn">
+                    I need validation
+                </button>
+<div class="absolute inset-0 bg-primary-container/30 blur-2xl rounded-full group-hover:blur-3xl transition-all -z-10"></div>
+</div>
+<div class="min-h-[120px] flex items-center justify-center py-stack-md" id="compliment-display">
+<p class="font-headline-md text-headline-md text-primary italic hidden" id="compliment-text"></p>
+</div>
+</section>
+<!-- Section 2: Emergency Buttons -->
+<section class="space-y-stack-md">
+<div class="text-center">
+<h2 class="font-headline-md text-headline-md text-on-surface-variant">Emergency Love Hotline</h2>
+<p class="text-on-surface-variant/70 mt-2">Press for immediate emotional first-aid.</p>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-stack-sm md:gap-stack-md">
+<!-- Button: I miss you -->
+<button class="glass-card p-10 rounded-xl text-left transition-all hover:translate-y-[-4px] hover:shadow-lg group" onclick="openModal('miss')">
+<span class="material-symbols-outlined text-4xl text-primary mb-4 block group-hover:scale-110 transition-transform">favorite</span>
+<span class="font-headline-md text-headline-md block text-primary">I miss you</span>
+<span class="text-sm text-on-surface-variant/60 block mt-1">When the distance feels too heavy</span>
+</button>
+<!-- Button: I’m sad -->
+<button class="glass-card p-10 rounded-xl text-left transition-all hover:translate-y-[-4px] hover:shadow-lg group" onclick="openModal('sad')">
+<span class="material-symbols-outlined text-4xl text-primary mb-4 block group-hover:scale-110 transition-transform">sentiment_dissatisfied</span>
+<span class="font-headline-md text-headline-md block text-primary">I’m sad</span>
+<span class="text-sm text-on-surface-variant/60 block mt-1">When you need a virtual hug</span>
+</button>
+<!-- Button: I’m angry -->
+<button class="glass-card p-10 rounded-xl text-left transition-all hover:translate-y-[-4px] hover:shadow-lg group" onclick="openModal('angry')">
+<span class="material-symbols-outlined text-4xl text-primary mb-4 block group-hover:scale-110 transition-transform">local_fire_department</span>
+<span class="font-headline-md text-headline-md block text-primary">I’m angry</span>
+<span class="text-sm text-on-surface-variant/60 block mt-1">Let's cool down together</span>
+</button>
+<!-- Button: I can’t sleep -->
+<button class="glass-card p-10 rounded-xl text-left transition-all hover:translate-y-[-4px] hover:shadow-lg group" onclick="openModal('sleep')">
+<span class="material-symbols-outlined text-4xl text-primary mb-4 block group-hover:scale-110 transition-transform">bedtime</span>
+<span class="font-headline-md text-headline-md block text-primary">I can’t sleep</span>
+<span class="text-sm text-on-surface-variant/60 block mt-1">Soft words for restless nights</span>
+</button>
+<!-- Button: I’m stressed -->
+<button class="glass-card p-10 rounded-xl text-left transition-all hover:translate-y-[-4px] hover:shadow-lg group lg:col-span-1" onclick="openModal('stress')">
+<span class="material-symbols-outlined text-4xl text-primary mb-4 block group-hover:scale-110 transition-transform">potted_plant</span>
+<span class="font-headline-md text-headline-md block text-primary">I’m stressed</span>
+<span class="text-sm text-on-surface-variant/60 block mt-1">A deep breath in card form</span>
+</button>
+</div>
+</section>
+<!-- Universe Counter -->
+<section class="glass-card p-stack-md rounded-xl text-center shadow-inner mt-stack-lg animate-float">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-stack-md divide-y md:divide-y-0 md:divide-x divide-primary-container/40">
+<div class="py-4">
+<div class="font-display-lg text-display-lg text-primary" id="counter-people">0</div>
+<p class="font-label-caps text-label-caps text-on-surface-variant">People I’d choose over you</p>
+</div>
+<div class="py-4">
+<div class="font-display-lg text-display-lg text-primary" id="counter-universes">0</div>
+<p class="font-label-caps text-label-caps text-on-surface-variant">Universes where I wouldn’t fall for you</p>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="flex flex-col items-center gap-stack-sm w-full text-center py-stack-lg bg-gradient-to-t from-primary-container/20 to-transparent">
+<div class="font-display-lg text-display-lg text-primary mb-2">Mi Amor</div>
+<div class="flex gap-stack-md mb-4">
+<a class="text-on-tertiary-fixed-variant hover:text-primary transition-colors font-label-caps text-label-caps" href="#">Privacy</a>
+<a class="text-on-tertiary-fixed-variant hover:text-primary transition-colors font-label-caps text-label-caps" href="#">Our Forever</a>
+<a class="text-on-tertiary-fixed-variant hover:text-primary transition-colors font-label-caps text-label-caps" href="#">Contact</a>
+</div>
+<p class="font-label-caps text-label-caps text-tertiary">Built with love for National Girlfriend Day</p>
+</footer>
+<!-- Modals -->
+<div class="fixed inset-0 bg-on-surface/40 backdrop-blur-sm z-[100] transition-opacity duration-300 flex items-center justify-center p-gutter" id="modal-overlay">
+<div class="bg-surface-container-lowest max-w-lg w-full rounded-lg p-10 relative shadow-2xl transition-transform duration-300 scale-100" id="modal-content">
+<button class="absolute top-4 right-4 text-on-surface-variant hover:text-primary" onclick="closeModal()">
+<span class="material-symbols-outlined">close</span>
+</button>
+<div class="space-y-stack-md text-center" id="modal-body">
+                <span class="material-symbols-outlined text-6xl text-primary-container mb-2" style="font-variation-settings: 'FILL' 1;">local_fire_department</span>
+                <h3 class="font-display-lg text-headline-md text-primary">Let's Breathe</h3>
+                <p class="text-body-lg text-on-surface-variant leading-relaxed">Whatever happened, it's valid that you're upset. Take a moment, whatever you need, i'm here, ready for even a chappal to the face :) &nbsp;I'm on your team, always. When you're ready, we can talk, or we can just go for a walk and forget the world together.</p>
+                <button onclick="closeModal()" class="mt-stack-md bg-primary text-on-primary px-8 py-3 rounded-full hover:scale-105 active:scale-95 transition-all">I feel a bit better</button>
+            </div>
+</div>
+</div>
+<script>
+        const compliments = [
+            "You’re beautiful, inside and out.",
+            "I’d choose you in every universe.",
+            "Your smile is my favorite solar system.",
+            "You make the world feel safe for me.",
+            "I am so incredibly proud of the person you are.",
+            "Every day with you is a gift I never expected.",
+            "You are enough, more than enough, always.",
+            "I'm so lucky you're mine.",
+            "You're the person my soul has been looking for.",
+            "The way you think is absolutely brilliant."
+        ];
+
+        const emergencyContent = {
+            miss: {
+                icon: 'favorite',
+                title: 'I Miss You Too',
+                text: "Distance is just a test of how far love can travel. Close your eyes, take a deep breath, and know that I'm carrying you in my heart right this second. We'll be together soon, and until then, imagine me holding your hand."
+            },
+            sad: {
+                icon: 'sentiment_dissatisfied',
+                title: 'It\'s Okay to Feel This',
+                text: "If I were there, I'd give you the biggest hug and forehead kisses and just sit with you. You don't have to be happy right now. You're allowed to be tired. Let it all out. I'm right here, listening to every word you're not saying or not saying."
+            },
+            angry: {
+                icon: 'local_fire_department',
+                title: 'Let\'s Breathe',
+                text: "Whatever happened, it's valid that you're upset. Take a moment, whatever you need, i'm here, ready for even a chappal to the face :) I'm on your team, always. When you're ready, we can talk, or we can just go for a walk and forget the world together."
+            },
+            sleep: {
+                icon: 'bedtime',
+                title: 'Rest Easy, Love',
+                text: "THEN GET OFF YOUR PHONE DUMMY (kiddingg). Try to relax and imagine you falling asleep on my arm to me petting you. You are safe. You are loved. Tomorrow is a fresh start, but for now, just let go.............. orrrr, you could just do it till you pass out 😈"
+            },
+            stress: {
+                icon: 'potted_plant',
+                title: 'One Step at a Time',
+                text: "You're doing so much, and you're doing it brilliantly. But even the sun sets to recharge. You dont need to figure out everything today or everything alone, and remember that you don't have to carry the whole world. I love you, no matter what gets done today."
+            }
+        };
+
+        const validationBtn = document.getElementById('validation-btn');
+        const complimentText = document.getElementById('compliment-text');
+
+        validationBtn.addEventListener('click', () => {
+            const randomCompliment = compliments[Math.floor(Math.random() * compliments.length)];
+            complimentText.classList.remove('hidden', 'compliment-enter');
+            void complimentText.offsetWidth; // Trigger reflow
+            complimentText.textContent = randomCompliment;
+            complimentText.classList.add('compliment-enter');
+        });
+
+        const overlay = document.getElementById('modal-overlay');
+        const modalContent = document.getElementById('modal-content');
+        const modalBody = document.getElementById('modal-body');
+
+        function openModal(type) {
+            const data = emergencyContent[type];
+            modalBody.innerHTML = `
+                <span class="material-symbols-outlined text-6xl text-primary-container mb-2" style="font-variation-settings: 'FILL' 1;">${data.icon}</span>
+                <h3 class="font-display-lg text-headline-md text-primary">${data.title}</h3>
+                <p class="text-body-lg text-on-surface-variant leading-relaxed">${data.text}</p>
+                <button onclick="closeModal()" class="mt-stack-md bg-primary text-on-primary px-8 py-3 rounded-full hover:scale-105 active:scale-95 transition-all">I feel a bit better</button>
+            `;
+            overlay.classList.remove('opacity-0', 'pointer-events-none');
+            modalContent.classList.remove('scale-95');
+            modalContent.classList.add('scale-100');
+        }
+
+        function closeModal() {
+            overlay.classList.add('opacity-0', 'pointer-events-none');
+            modalContent.classList.add('scale-95');
+            modalContent.classList.remove('scale-100');
+        }
+
+        overlay.addEventListener('click', (e) => {
+            if (e.target === overlay) closeModal();
+        });
+
+        // Universe Counters Animation
+        function animateCounter(id, target) {
+            let current = 100;
+            const element = document.getElementById(id);
+            const duration = 2000;
+            const start = performance.now();
+
+            function update(now) {
+                const elapsed = now - start;
+                const progress = Math.min(elapsed / duration, 1);
+                const eased = 1 - Math.pow(1 - progress, 4); // easeOutQuart
+                const value = Math.floor(100 * (1 - eased));
+                
+                element.textContent = value;
+
+                if (progress < 1) {
+                    requestAnimationFrame(update);
+                } else {
+                    element.textContent = target;
+                }
+            }
+            requestAnimationFrame(update);
+        }
+
+        // Trigger counter animation on load
+        window.addEventListener('load', () => {
+            setTimeout(() => {
+                animateCounter('counter-people', 0);
+                animateCounter('counter-universes', 0);
+            }, 500);
+        });
+    </script>
+
+
+
+
+
+
+
+
+
+
+</body></html>

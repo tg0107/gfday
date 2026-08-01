@@ -1,0 +1,319 @@
+<!DOCTYPE html><html class="light" lang="en" style=""><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>Amour | Error 404: No Flaws Found</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700&amp;family=Playfair+Display:wght@700&amp;family=JetBrains+Mono:wght@400;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        
+        .cursor-heart {
+            cursor: url('https://cur.cursors-4u.net/symbols/sym-1/sym1.cur'), auto;
+        }
+
+        .terminal-flicker {
+            animation: flicker 0.15s infinite;
+        }
+
+        @keyframes flicker {
+            0% { opacity: 0.97; }
+            50% { opacity: 1; }
+            100% { opacity: 0.98; }
+        }
+
+        .typewriter-cursor::after {
+            content: "█";
+            animation: blink 1s step-start infinite;
+            color: #78555e;
+        }
+
+        @keyframes blink {
+            50% { opacity: 0; }
+        }
+
+        .star-hidden {
+            opacity: 0.1;
+            transition: all 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            cursor: pointer;
+        }
+
+        .star-hidden:hover {
+            opacity: 1;
+            transform: scale(1.5) rotate(15deg);
+            color: #ffd1dc;
+            text-shadow: 0 0 10px #ffd1dc;
+        }
+
+        .glass-panel {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.4);
+        }
+
+        .aura-bg {
+            background: radial-gradient(circle at 50% 50%, #fffdf0 0%, #fefccf 100%);
+            position: fixed;
+            inset: 0;
+            z-index: -1;
+        }
+
+        .aura-blur {
+            position: fixed;
+            width: 60vw;
+            height: 60vw;
+            background: radial-gradient(circle, rgba(255, 209, 220, 0.4) 0%, transparent 70%);
+            filter: blur(80px);
+            z-index: -1;
+            animation: float-aura 20s infinite alternate ease-in-out;
+        }
+
+        @keyframes float-aura {
+            from { transform: translate(-10%, -10%); }
+            to { transform: translate(20%, 20%); }
+        }
+    </style>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-surface-variant": "#4f4446",
+                    "primary-container": "#ffd1dc",
+                    "surface-variant": "#e6e5b9",
+                    "surface-container-low": "#f8f6c9",
+                    "on-tertiary-fixed": "#022020",
+                    "surface-dim": "#dedcb1",
+                    "error": "#ba1a1a",
+                    "on-surface": "#1d1d03",
+                    "primary-fixed": "#ffd9e2",
+                    "on-background": "#1d1d03",
+                    "on-secondary-fixed": "#191b29",
+                    "inverse-surface": "#323214",
+                    "secondary-container": "#e1e1f5",
+                    "outline": "#817476",
+                    "tertiary": "#476364",
+                    "inverse-primary": "#e7bbc6",
+                    "on-secondary-fixed-variant": "#444655",
+                    "on-primary": "#ffffff",
+                    "secondary-fixed": "#e1e1f5",
+                    "surface-container-highest": "#e6e5b9",
+                    "primary": "#78555e",
+                    "primary-fixed-dim": "#e7bbc6",
+                    "surface-tint": "#78555e",
+                    "on-primary-fixed": "#2d141c",
+                    "surface-container-lowest": "#ffffff",
+                    "secondary": "#5c5d6e",
+                    "secondary-fixed-dim": "#c5c5d8",
+                    "surface-container-high": "#eceabe",
+                    "inverse-on-surface": "#f5f3c7",
+                    "on-primary-fixed-variant": "#5e3e47",
+                    "tertiary-fixed-dim": "#aecccc",
+                    "on-error-container": "#93000a",
+                    "on-tertiary-container": "#4a6666",
+                    "on-error": "#ffffff",
+                    "surface-container": "#f2f0c4",
+                    "on-tertiary-fixed-variant": "#304b4c",
+                    "tertiary-fixed": "#cae8e8",
+                    "on-primary-container": "#7a5761",
+                    "surface-bright": "#fefccf",
+                    "on-tertiary": "#ffffff",
+                    "surface": "#fefccf",
+                    "error-container": "#ffdad6",
+                    "tertiary-container": "#c4e3e3",
+                    "background": "#fefccf",
+                    "on-secondary-container": "#626374",
+                    "on-secondary": "#ffffff",
+                    "outline-variant": "#d3c3c5"
+            },
+            "borderRadius": {
+                    "DEFAULT": "1rem",
+                    "lg": "2rem",
+                    "xl": "3rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "gutter": "24px",
+                    "stack-sm": "12px",
+                    "stack-lg": "64px",
+                    "margin-mobile": "20px",
+                    "stack-md": "32px",
+                    "unit": "8px",
+                    "container-max": "1100px"
+            },
+            "fontFamily": {
+                    "body-md": ["Plus Jakarta Sans"],
+                    "label-caps": ["Plus Jakarta Sans"],
+                    "body-lg": ["Plus Jakarta Sans"],
+                    "display-lg": ["Playfair Display"],
+                    "headline-md": ["Playfair Display"],
+                    "display-mobile": ["Playfair Display"],
+                    "mono": ["JetBrains Mono", "monospace"]
+            },
+            "fontSize": {
+                    "body-md": ["16px", {"lineHeight": "1.5", "fontWeight": "400"}],
+                    "label-caps": ["12px", {"lineHeight": "1.0", "letterSpacing": "0.1em", "fontWeight": "600"}],
+                    "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "display-lg": ["48px", {"lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "headline-md": ["24px", {"lineHeight": "1.4", "fontWeight": "600"}],
+                    "display-mobile": ["32px", {"lineHeight": "1.2", "fontWeight": "700"}]
+            }
+          },
+        },
+      }
+    </script>
+</head>
+<body class="bg-background text-on-background font-body-md cursor-heart overflow-x-hidden min-h-screen">
+<div class="aura-bg"></div>
+<div class="aura-blur top-0 left-0"></div>
+<div class="aura-blur bottom-0 right-0" style="animation-delay: -5s;"></div>
+<!-- Navigation Bar -->
+<nav class="fixed top-0 left-0 right-0 z-50 flex justify-between items-center px-gutter py-unit bg-surface/80 backdrop-blur-xl rounded-full mt-4 mx-auto w-[90%] max-container-max border border-white/40 shadow-xl">
+<div class="font-display-mobile text-display-mobile text-primary-container drop-shadow-sm px-4">Mi Amor</div>
+<div class="hidden md:flex items-center gap-stack-md">
+<a class="text-on-surface-variant hover:text-primary transition-colors font-body-md text-body-md hover:scale-105 transition-transform duration-300" href="index.html">Home</a>
+
+<a class="text-on-surface-variant hover:text-primary transition-colors font-body-md text-body-md hover:scale-105 transition-transform duration-300" href="validation-care-center.html">Love Notes</a>
+<a class="text-primary font-bold border-b-2 border-primary-container pb-1 font-body-md text-body-md hover:scale-105 transition-transform duration-300" href="#">Program</a>
+</div>
+<div class="flex items-center gap-unit px-4">
+<span class="material-symbols-outlined text-primary hover:scale-110 cursor-pointer" style="font-variation-settings: 'FILL' 1;">favorite</span>
+</div>
+</nav>
+<!-- Main Content -->
+<main class="pt-32 pb-stack-lg px-margin-mobile flex flex-col items-center min-h-screen">
+<!-- Retro Terminal Window -->
+<div class="w-full max-w-4xl glass-panel rounded-lg shadow-2xl overflow-hidden border border-primary-container/30 relative">
+<!-- Terminal Header -->
+<div class="bg-primary-container/20 px-6 py-4 flex items-center justify-between border-b border-primary-container/40">
+<div class="flex gap-2">
+<div class="w-3 h-3 rounded-full bg-[#ffb3c1]"></div>
+<div class="w-3 h-3 rounded-full bg-[#f8f6c9]"></div>
+<div class="w-3 h-3 rounded-full bg-[#cae8e8]"></div>
+</div>
+<div class="text-primary font-mono text-[14px] font-bold tracking-widest uppercase">System Diagnosis: Red_Flags.exe</div>
+<div class="w-10"></div>
+</div>
+<!-- Terminal Body -->
+<div class="p-8 font-mono text-primary min-h-[450px] terminal-flicker bg-white/40">
+<div class="space-y-2 text-[18px]" id="terminal-content">
+<p class="">Initializing scan...</p>
+<p class="">&gt; Run system_check --girlfriend</p><p class="">&gt; Loading empathy modules...</p><p class="">&gt; Analysing sense of humor [PASS]</p><p class="">&gt; Loading style.css... Done. (Looking great btw)</p><p class="">&gt; Checking for red flags...</p><p class="">Searching deep archives...</p><p class="">Checking memory bank: 'That time you stole my tshirt'...</p><p class="">Result: Cute. Not a flag.</p><p class="">&gt; Re-scanning for actual flaws...</p><p class="">...</p><p class="">...</p><p class="">...</p><p class=""><span class="text-error font-bold text-[22px]">ERROR 404: NO FLAWS FOUND.</span></p><p class="">&gt; System recommendation: Buy her flowers immediately.</p><p class="">&gt; Total Flaws: 0.000</p><p class="">&gt; Status: Absolutely perfect.</p><p class="">&gt; Run system_check --girlfriend</p><p class="">&gt; Loading empathy modules...</p><p class="">&gt; Analysing sense of humor [PASS]</p><p class="">&gt; Loading style.css... Done. (Looking great btw)</p><p class="">&gt; Checking for red flags...</p><p class="">Searching deep archives...</p><p class="">Checking memory bank: 'That time you stole my hoodie'...</p><p class="">Result: Cute. Not a flag.</p><p class="">&gt; Re-scanning for actual flaws...</p><p class="">...</p><p class="">...</p><p class="">...</p><p class=""><span class="text-error font-bold text-[22px]">ERROR 404: NO FLAWS FOUND.</span></p><p class="">&gt; System recommendation: Buy her flowers immediately.</p><p class="">&gt; Total Flaws: 0.000</p><p class="">&gt; Status: Absolutely perfect.</p><p class="">&gt; Run system_check --girlfriend</p><p class="">&gt; Loading empathy modules...</p><p class="">&gt; Analysing sense of humor [PASS]</p><p class="">&gt; Loading style.css... Done. (Looking great btw)</p><p class="">&gt; Checking for red flags...</p><p class="">Searching deep archives...</p><p class="">Checking memory bank: 'That time you stole my hoodie'...</p><p class="">Result: Cute. Not a flag.</p><p class="">&gt; Re-scanning for actual flaws...</p><p class="">...</p><p class="">...</p><p class="">...</p><p class=""><span class="text-error font-bold text-[22px]">ERROR 404: NO FLAWS FOUND.</span></p><p class="">&gt; System recommendation: Buy her flowers immediately.</p><p class="">&gt; Total Flaws: 0.000</p><p class="typewriter-cursor">&gt; Status: Absolutely perfect.</p></div>
+</div>
+<!-- Interactive Hidden Stars Section -->
+<div class="absolute bottom-4 right-6 flex gap-4">
+<div class="star-hidden material-symbols-outlined text-3xl transition-all" onclick="revealCompliment(this, 'Your laugh is the best sound in the world.')" title="Secret No. 1">star</div>
+<div class="star-hidden material-symbols-outlined text-3xl transition-all" onclick="revealCompliment(this, 'You make every day feel like a movie.')" title="Secret No. 2">star</div>
+<div class="star-hidden material-symbols-outlined text-3xl transition-all" onclick="revealCompliment(this, 'I am still not over how pretty you are.')" title="Secret No. 3">star</div>
+</div>
+</div>
+<!-- Complement Popover Target -->
+<div class="fixed bottom-12 left-1/2 -translate-x-1/2 opacity-0 transform translate-y-10 transition-all duration-500 bg-white shadow-xl px-8 py-4 rounded-full border border-primary-container flex items-center gap-3 z-[100]" id="compliment-toast">
+<span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 1;">auto_awesome</span>
+<span class="font-headline-md text-primary italic" id="compliment-text"></span>
+</div>
+<!-- Detailed Card Section -->
+<section class="mt-stack-lg w-full max-w-container-max grid grid-cols-1 md:grid-cols-3 gap-8">
+<!-- Card 1 -->
+<div class="glass-panel p-10 rounded-lg flex flex-col gap-4 hover:scale-[1.02] transition-transform">
+<span class="material-symbols-outlined text-primary-container text-4xl">bug_report</span>
+<h3 class="font-headline-md text-primary">Zero Bugs Found</h3>
+<p class="text-on-surface-variant font-body-md">The core architecture of your personality is remarkably stable. Emotional responsiveness is at an all-time high.</p>
+</div>
+<!-- Card 2 -->
+<div class="glass-panel p-10 rounded-lg flex flex-col gap-4 hover:scale-[1.02] transition-transform">
+<span class="material-symbols-outlined text-primary-container text-4xl">security</span>
+<h3 class="font-headline-md text-primary">Security Level: Safe</h3>
+<p class="text-on-surface-variant font-body-md">My heart is currently in a high-security vault only you have the biometric key to. No unauthorized access detected.</p>
+</div>
+<!-- Card 3 -->
+<div class="glass-panel p-10 rounded-lg flex flex-col gap-4 hover:scale-[1.02] transition-transform">
+<span class="material-symbols-outlined text-primary-container text-4xl">speed</span>
+<h3 class="font-headline-md text-primary">Hyper-Speed Love</h3>
+<p class="text-on-surface-variant font-body-md">The rate of falling for you has exceeded all theoretical limits. Physics engine currently recalculating gravity.</p>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="flex flex-col items-center gap-stack-sm w-full text-center py-stack-lg bg-gradient-to-t from-primary-container/20 to-transparent">
+<div class="font-display-lg text-display-lg text-primary drop-shadow-sm">Mi Amor</div>
+<div class="flex gap-gutter font-label-caps text-label-caps text-on-tertiary-fixed-variant uppercase tracking-widest">
+<a class="hover:text-primary transition-colors cursor-heart" href="#">Privacy</a>
+<a class="hover:text-primary transition-colors cursor-heart" href="#">Our Forever</a>
+<a class="hover:text-primary transition-colors cursor-heart" href="#">Contact</a>
+</div>
+<p class="font-label-caps text-label-caps text-tertiary mt-4">Built with love for National Girlfriend Day</p>
+</footer>
+<script>
+        const terminal = document.getElementById('terminal-content');
+        const sequences = [
+            { text: "> Run system_check --girlfriend", delay: 800 },
+            { text: "> Loading empathy modules...", delay: 1000 },
+            { text: "> Analysing sense of humor [PASS]", delay: 600 },
+            { text: "> Loading style.css... Done. (Looking great btw)", delay: 1200 },
+            { text: "> Checking for red flags...", delay: 1500 },
+            { text: "Searching deep archives...", delay: 800 },
+            { text: "Checking memory bank: 'That time you stole my hoodie'...", delay: 900 },
+            { text: "Result: Cute. Not a flag.", delay: 400 },
+            { text: "> Re-scanning for actual flaws...", delay: 2000 },
+            { text: "...", delay: 500 },
+            { text: "...", delay: 500 },
+            { text: "...", delay: 500 },
+            { text: "<span class='text-error font-bold text-[22px]'>ERROR 404: NO FLAWS FOUND.</span>", delay: 1000 },
+            { text: "> System recommendation: Buy her flowers immediately.", delay: 800 },
+            { text: "> Total Flaws: 0.000", delay: 500 },
+            { text: "> Status: Absolutely perfect.", delay: 500 },
+        ];
+
+        let index = 0;
+        function typeNext() {
+            if (index < sequences.length) {
+                const p = document.createElement('p');
+                p.innerHTML = sequences[index].text;
+                terminal.appendChild(p);
+                terminal.scrollTop = terminal.scrollHeight;
+                
+                // Add cursor to latest line
+                const allP = terminal.querySelectorAll('p');
+                allP.forEach(el => el.classList.remove('typewriter-cursor'));
+                p.classList.add('typewriter-cursor');
+
+                index++;
+                setTimeout(typeNext, sequences[index - 1].delay);
+            }
+        }
+
+        window.onload = () => {
+            setTimeout(typeNext, 1000);
+        };
+
+        function revealCompliment(star, message) {
+            const toast = document.getElementById('compliment-toast');
+            const text = document.getElementById('compliment-text');
+            
+            text.innerText = message;
+            toast.style.opacity = '1';
+            toast.style.transform = 'translate(-50%, -20px)';
+            
+            star.style.color = '#78555e';
+            star.style.opacity = '1';
+            star.innerText = 'favorite';
+            star.style.pointerEvents = 'none';
+
+            setTimeout(() => {
+                toast.style.opacity = '0';
+                toast.style.transform = 'translate(-50%, 40px)';
+            }, 3000);
+        }
+    </script>
+
+
+
+
+
+
+</body></html>

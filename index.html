@@ -1,0 +1,436 @@
+<!DOCTYPE html><html class="scroll-smooth" lang="en" style=""><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>Amour - National Girlfriend Day</title>
+<link href="https://fonts.googleapis.com" rel="preconnect">
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&amp;family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-surface-variant": "#4f4446",
+                    "primary-container": "#ffd1dc",
+                    "surface-variant": "#e6e5b9",
+                    "surface-container-low": "#f8f6c9",
+                    "on-tertiary-fixed": "#022020",
+                    "surface-dim": "#dedcb1",
+                    "error": "#ba1a1a",
+                    "on-surface": "#1d1d03",
+                    "primary-fixed": "#ffd9e2",
+                    "on-background": "#1d1d03",
+                    "on-secondary-fixed": "#191b29",
+                    "inverse-surface": "#323214",
+                    "secondary-container": "#e1e1f5",
+                    "outline": "#817476",
+                    "tertiary": "#476364",
+                    "inverse-primary": "#e7bbc6",
+                    "on-secondary-fixed-variant": "#444655",
+                    "on-primary": "#ffffff",
+                    "secondary-fixed": "#e1e1f5",
+                    "surface-container-highest": "#e6e5b9",
+                    "primary": "#78555e",
+                    "primary-fixed-dim": "#e7bbc6",
+                    "surface-tint": "#78555e",
+                    "on-primary-fixed": "#2d141c",
+                    "surface-container-lowest": "#ffffff",
+                    "secondary": "#5c5d6e",
+                    "secondary-fixed-dim": "#c5c5d8",
+                    "surface-container-high": "#eceabe",
+                    "inverse-on-surface": "#f5f3c7",
+                    "on-primary-fixed-variant": "#5e3e47",
+                    "tertiary-fixed-dim": "#aecccc",
+                    "on-error-container": "#93000a",
+                    "on-tertiary-container": "#4a6666",
+                    "on-error": "#ffffff",
+                    "surface-container": "#f2f0c4",
+                    "on-tertiary-fixed-variant": "#304b4c",
+                    "tertiary-fixed": "#cae8e8",
+                    "on-primary-container": "#7a5761",
+                    "surface-bright": "#fefccf",
+                    "on-tertiary": "#ffffff",
+                    "surface": "#fefccf",
+                    "error-container": "#ffdad6",
+                    "tertiary-container": "#c4e3e3",
+                    "background": "#fefccf",
+                    "on-secondary-container": "#626374",
+                    "on-secondary": "#ffffff",
+                    "outline-variant": "#d3c3c5"
+            },
+            "borderRadius": {
+                    "DEFAULT": "1rem",
+                    "lg": "2rem",
+                    "xl": "3rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "gutter": "24px",
+                    "stack-sm": "12px",
+                    "stack-lg": "64px",
+                    "margin-mobile": "20px",
+                    "stack-md": "32px",
+                    "unit": "8px",
+                    "container-max": "1100px"
+            },
+            "fontFamily": {
+                    "body-md": ["Plus Jakarta Sans"],
+                    "label-caps": ["Plus Jakarta Sans"],
+                    "body-lg": ["Plus Jakarta Sans"],
+                    "display-lg": ["Playfair Display"],
+                    "headline-md": ["Playfair Display"],
+                    "display-mobile": ["Playfair Display"]
+            },
+            "fontSize": {
+                    "body-md": ["16px", {"lineHeight": "1.5", "fontWeight": "400"}],
+                    "label-caps": ["12px", {"lineHeight": "1.0", "letterSpacing": "0.1em", "fontWeight": "600"}],
+                    "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "display-lg": ["48px", {"lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "headline-md": ["24px", {"lineHeight": "1.4", "fontWeight": "600"}],
+                    "display-mobile": ["32px", {"lineHeight": "1.2", "fontWeight": "700"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        
+        body {
+            cursor: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24' fill='%2378555e'><path d='M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z'/></svg>") 12 12, auto;
+            overflow-x: hidden;
+        }
+
+        .cursor-heart {
+            cursor: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24' fill='%2378555e'><path d='M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z'/></svg>") 12 12, pointer;
+        }
+
+        .click-heart {
+            position: fixed;
+            pointer-events: none;
+            z-index: 100;
+            animation: float-up 1s ease-out forwards;
+        }
+
+        @keyframes float-up {
+            0% { transform: translateY(0) scale(0); opacity: 1; }
+            100% { transform: translateY(-100px) scale(1.5); opacity: 0; }
+        }
+
+        #butterfly {
+            position: fixed;
+            pointer-events: none;
+            z-index: 60;
+            width: 32px;
+            height: 32px;
+        }
+
+        .butterfly-wing {
+            animation: flap 0.2s infinite alternate;
+            transform-origin: center;
+        }
+
+        @keyframes flap {
+            from { transform: scaleX(1); }
+            to { transform: scaleX(0.2); }
+        }
+
+        .glass-card {
+            background: rgba(254, 252, 207, 0.8);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.4);
+        }
+
+        .glow-button:hover {
+            box-shadow: 0 0 20px rgba(255, 209, 220, 0.8);
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body-md min-h-screen flex flex-col selection:bg-primary-container selection:text-on-primary-container">
+<!-- Hero/Shader Background Container -->
+<div class="fixed inset-0 z-0">
+<!-- STITCH_SHADER_START:ANIMATION_1 class="absolute inset-0 w-full h-full opacity-60" -->
+<div class="absolute inset-0 w-full h-full opacity-60" style="display:block;">
+<canvas id="shader-canvas-ANIMATION_1" style="display:block;width:100%;height:100%" width="1280" height="1915"></canvas>
+<script>
+(function() {
+  const canvas = document.getElementById('shader-canvas-ANIMATION_1');
+
+  // Sync the WebGL drawing-buffer size with the CSS-driven layout size.
+  // This fires on initial layout and whenever the element is resized.
+  function syncSize() {
+    const w = canvas.clientWidth  || 1280;
+    const h = canvas.clientHeight || 720;
+    if (canvas.width !== w || canvas.height !== h) {
+      canvas.width  = w;
+      canvas.height = h;
+    }
+  }
+  if (typeof ResizeObserver !== 'undefined') {
+    new ResizeObserver(syncSize).observe(canvas);
+  }
+  syncSize();
+
+  const gl = canvas.getContext('webgl') || canvas.getContext('experimental-webgl');
+  if (!gl) return;
+  const vs = `attribute vec2 a_position;
+varying vec2 v_texCoord;
+void main() {
+  v_texCoord = a_position * 0.5 + 0.5;
+  gl_Position = vec4(a_position, 0.0, 1.0);
+}`;
+  const fs = `precision highp float;
+uniform float u_time;
+uniform vec2 u_resolution;
+varying vec2 v_texCoord;
+
+void main() {
+    vec2 uv = v_texCoord;
+    
+    // Soft pastel gradient background
+    vec3 color1 = vec3(1.0, 0.82, 0.86); // Blush Pink
+    vec3 color2 = vec3(0.9, 0.9, 0.98); // Lavender
+    vec3 color3 = vec3(0.88, 1.0, 1.0); // Baby Blue
+    
+    float noise = sin(uv.x * 2.0 + u_time * 0.5) * 0.5 + 0.5;
+    vec3 finalColor = mix(color1, mix(color2, color3, uv.y), noise * uv.y);
+    
+    // Subtle sparkle/glow effect
+    float sparkle = pow(fract(sin(dot(uv + u_time * 0.01, vec2(12.9898, 78.233))) * 43758.5453), 20.0);
+    finalColor += sparkle * 0.1;
+    
+    gl_FragColor = vec4(finalColor, 1.0);
+}`;
+  function cs(type, src) {
+    const s = gl.createShader(type);
+    gl.shaderSource(s, src);
+    gl.compileShader(s);
+    return s;
+  }
+  const prog = gl.createProgram();
+  gl.attachShader(prog, cs(gl.VERTEX_SHADER, vs));
+  gl.attachShader(prog, cs(gl.FRAGMENT_SHADER, fs));
+  gl.linkProgram(prog);
+  gl.useProgram(prog);
+  const buf = gl.createBuffer();
+  gl.bindBuffer(gl.ARRAY_BUFFER, buf);
+  gl.bufferData(gl.ARRAY_BUFFER, new Float32Array([-1,-1, 1,-1, -1,1, 1,1]), gl.STATIC_DRAW);
+  const pos = gl.getAttribLocation(prog, 'a_position');
+  gl.enableVertexAttribArray(pos);
+  gl.vertexAttribPointer(pos, 2, gl.FLOAT, false, 0, 0);
+  const uTime = gl.getUniformLocation(prog, 'u_time');
+  const uRes = gl.getUniformLocation(prog, 'u_resolution');
+  const uMouse = gl.getUniformLocation(prog, 'u_mouse');
+
+  // u_mouse is in pixel coordinates matching u_resolution (ShaderToy convention).
+  // Shaders that need normalized coords should use: u_mouse / u_resolution.
+  let mouse = { x: canvas.width / 2, y: canvas.height / 2 };
+  window.addEventListener('mousemove', (event) => {
+    const rect = canvas.getBoundingClientRect();
+    if (rect.width && rect.height) {
+      const nx = (event.clientX - rect.left) / rect.width;
+      const ny = 1.0 - (event.clientY - rect.top) / rect.height;
+      mouse.x = nx * canvas.width;
+      mouse.y = ny * canvas.height;
+    }
+  });
+
+  function render(t) {
+    if (typeof ResizeObserver === 'undefined') syncSize();
+    gl.viewport(0, 0, canvas.width, canvas.height);
+    if (uTime) gl.uniform1f(uTime, t * 0.001);
+    if (uRes) gl.uniform2f(uRes, canvas.width, canvas.height);
+    if (uMouse) gl.uniform2f(uMouse, mouse.x, mouse.y);
+    gl.drawArrays(gl.TRIANGLE_STRIP, 0, 4);
+    requestAnimationFrame(render);
+  }
+  render(0);
+})();
+</script>
+</div>
+<!-- STITCH_SHADER_END:ANIMATION_1 -->
+<div class="absolute inset-0 bg-gradient-to-b from-transparent via-background/20 to-background/40"></div>
+</div>
+<!-- Navigation Shell (TopAppBar) -->
+<header class="fixed top-0 left-0 right-0 z-50 flex justify-between items-center px-gutter py-unit rounded-full mt-4 mx-auto w-[90%] max-w-container-max bg-surface/80 backdrop-blur-xl border border-white/40 shadow-xl transition-all duration-300">
+<div class="flex items-center gap-2">
+<span class="font-display-mobile text-display-mobile text-primary-container drop-shadow-sm">Mi Amor</span>
+</div>
+<nav class="hidden md:flex gap-8 items-center">
+<a class="font-body-md text-body-md text-primary font-bold border-b-2 border-primary-container pb-1 hover:scale-105 transition-transform duration-300" href="#">Home</a>
+
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors hover:scale-105 transition-transform duration-300" href="validation-care-center.html">Love Notes</a>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors hover:scale-105 transition-transform duration-300" href="system-report-flaw-finder.html">Wishes</a>
+</nav>
+<div class="flex items-center gap-4">
+<button class="material-symbols-outlined text-primary hover:scale-105 transition-transform duration-300" data-icon="favorite" style="font-variation-settings: 'FILL' 1;">favorite</button>
+<button class="md:hidden material-symbols-outlined text-primary">menu</button>
+</div>
+</header>
+<!-- Main Content Canvas -->
+<main class="relative z-10 flex-grow flex flex-col items-center justify-center pt-32 px-gutter">
+<!-- Hero Section -->
+<section class="flex flex-col items-center text-center max-w-4xl animate-fade-in-up">
+<div class="mb-4">
+<span class="font-label-caps text-label-caps text-primary tracking-[0.2em] bg-primary-container/30 px-4 py-1 rounded-full border border-primary-container/50">NATIONAL GIRLFRIEND DAY</span>
+</div>
+<h1 class="font-display-lg text-display-lg md:text-8xl text-primary mb-6 leading-tight drop-shadow-sm">
+                Happy National Girlfriend Day <span class="text-error">❤️</span>
+</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-stack-md max-w-lg italic">
+                "Made with an unhealthy amount of love."
+            </p>
+<div class="flex flex-col items-center gap-6">
+<button class="glow-button group relative px-12 py-5 bg-primary text-white font-body-lg text-body-lg rounded-full shadow-lg hover:scale-105 active:scale-95 transition-all duration-300 flex items-center gap-3" id="enter-btn" onclick="window.location.href='cuteness-analysis-research-lab.html'">
+<span class="">Enter My Heart</span>
+<span class="material-symbols-outlined transition-transform group-hover:translate-x-1" data-icon="arrow_forward">arrow_forward</span>
+</button>
+<div class="flex items-center gap-2 text-on-tertiary-fixed-variant opacity-60">
+<span class="material-symbols-outlined text-[18px]" data-icon="lock">lock</span>
+<span class="text-label-caps">FOR YOUR EYES ONLY</span>
+</div>
+</div>
+</section>
+<!-- Bento Grid for Memory Lane (Extra Content) -->
+<section class="w-full max-w-container-max mt-stack-lg pb-stack-lg">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-6">
+<!-- Card 1 -->
+<div class="md:col-span-8 glass-card rounded-lg p-stack-md flex flex-col justify-end min-h-[400px] hover:scale-[1.02] transition-transform duration-500 shadow-xl overflow-hidden group">
+<div class="absolute inset-0 z-0">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="A cinematic, soft-focus photograph of a couple walking through a golden sunset field of wildflowers. The lighting is warm and hazy, capturing a feeling of eternal summer and romantic nostalgia. The style is modern digital photography with a fine-art film aesthetic, dominated by soft pinks, oranges, and warm cream tones." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB1eUBeROeS9eSB3o56pUcH6M1QS2fZL8ErSLMTX0H2fqAhMLhYcm8dBOvODMUXJeSI4H4zvQ8oW_dEQfAb-2kAPfIhCktxlSjxeZJRjJYjxy6P2xAolj219WdGOmRGtWVdJAK7BrdCEPLUvzp6vOkRFvHKTKfRny2gzGQ0QEZEnZaORfp2j2bPsilpqWFvI76Dkt89B-3ZSX_IdW7I50c0eePhIzK7QJW6UZA2hwjtsZACx4LlbfXHFBsvod2g-cZ-ZAaoG0WEEVV-1A">
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent"></div>
+</div>
+<div class="relative z-10 text-white">
+<h2 class="font-headline-md text-headline-md mb-2">Here's to my partner in everything</h2>
+<p class="font-body-md opacity-90 max-w-md">Remember this? &nbsp;Everyone was staring at Regina George's Ass when she accidentally slipped but my Regina George (minus all the bully behaviour) was sitting right beside me</p>
+</div>
+</div>
+<!-- Card 2 -->
+<div class="md:col-span-4 glass-card rounded-lg p-stack-md flex flex-col items-center justify-center text-center shadow-xl hover:scale-[1.02] transition-transform">
+<div class="w-16 h-16 bg-primary-container rounded-full flex items-center justify-center mb-6">
+<span class="material-symbols-outlined text-primary text-3xl" data-icon="auto_awesome" style="font-variation-settings: 'FILL' 1;">auto_awesome</span>
+</div>
+<h3 class="font-headline-md text-primary mb-2">Magic in the Ordinary</h3>
+<p class="font-body-md text-on-surface-variant">Even a Tuesday grocery run feels like an adventure (like the one you made for me) when im holding your hand (and ton of buldak w my other hand)</p>
+</div>
+<!-- Card 3 -->
+<div class="md:col-span-4 glass-card rounded-lg p-stack-md flex flex-col shadow-xl hover:scale-[1.02] transition-transform">
+<span class="font-label-caps text-primary-container bg-primary px-3 py-1 rounded-full self-start mb-4">FAVORITE NOTE</span>
+<blockquote class="font-headline-md italic text-primary mb-4">"You are my today and all of my tomorrows."</blockquote>
+<p class="font-body-md text-on-surface-variant text-right">— Forever Yours</p>
+</div>
+<!-- Card 4 -->
+<div class="md:col-span-8 glass-card rounded-lg p-0 shadow-xl hover:scale-[1.02] transition-transform overflow-hidden flex flex-col md:flex-row">
+<div class="md:w-1/2 h-64 md:h-full">
+<img class="w-full h-full object-cover" data-alt="A macro close-up of two hands gently intertwined, resting on a white linen surface. The lighting is high-key and soft, illuminating the delicate textures of skin and fabric. The atmosphere is peaceful, intimate, and secure, utilizing a soft-focus background with subtle lavender and blush pink highlights." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD83b-jlw0JUzyTuAfYd1EOrIVCCFC2_uG5vpqhl5sbpmFGL36U4TbvNebPZRhs_cssaYD-VX7Cd8R80Tdk9Drr8AYlC5nias2UPAWVoiXorMBPVSkCGcltwMcLX7UbyZoMFRAXcDWu9JMlv48byJHjoDH68-Byt22DGbPcNg7k5LSml710harOg6AA8VCZUaXK9xgwdpZpqKnyBh1vTlhxv1pgHqR3SUsNU-Ub9RnH9wLIo2CALtaySuqBEI3iwusujIJNEApe_14bQQ">
+</div>
+<div class="md:w-1/2 p-stack-md flex flex-col justify-center">
+<h3 class="font-headline-md text-primary mb-2">Little Things</h3>
+<p class="font-body-md text-on-surface-variant mb-6">The way you tilt your head and space out when you're thinking, the way you ramble about things you love. Thank you for being you.</p>
+<a class="text-primary font-bold flex items-center gap-2 hover:translate-x-2 transition-transform" href="our-story-achievements-vault.html">
+                            See trophies&nbsp;<span class="material-symbols-outlined" data-icon="chevron_right">chevron_right</span>
+</a>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer Shell -->
+<footer class="relative z-10 w-full py-stack-lg bg-gradient-to-t from-primary-container/20 to-transparent flex flex-col items-center gap-stack-sm text-center">
+<span class="font-display-lg text-display-lg text-primary">Mi Amor</span>
+<!-- Random Thought Container -->
+<div class="font-body-lg text-primary italic max-w-sm mb-4 animate-pulse" id="random-thought">She looks so pretty today, even if I haven't seen her yet.</div>
+<div class="flex gap-8 mb-4">
+<a class="font-label-caps text-label-caps text-on-tertiary-fixed-variant hover:text-primary transition-colors cursor-heart" href="#">Privacy</a>
+<a class="font-label-caps text-label-caps text-on-tertiary-fixed-variant hover:text-primary transition-colors cursor-heart" href="#">Our Forever</a>
+<a class="font-label-caps text-label-caps text-on-tertiary-fixed-variant hover:text-primary transition-colors cursor-heart" href="#">Contact</a>
+</div>
+<p class="font-label-caps text-label-caps text-tertiary">Built with love for National Girlfriend Day</p>
+</footer>
+<!-- Butterfly Element -->
+<div id="butterfly" style="left: 869.856035px; top: 297.099685px; transform: rotate(158.47503deg);">
+<svg fill="none" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+<path class="butterfly-wing" d="M50 50 C20 10, 10 40, 50 50 Z" fill="#FFB7C5" stroke="#78555e" stroke-width="2"></path>
+<path class="butterfly-wing" d="M50 50 C80 10, 90 40, 50 50 Z" fill="#FFB7C5" stroke="#78555e" stroke-width="2"></path>
+<path d="M50 30 L50 70" stroke="#78555e" stroke-linecap="round" stroke-width="3"></path>
+</svg>
+</div>
+<script>
+        // Tiny hearts on click
+        document.addEventListener('click', (e) => {
+            for (let i = 0; i < 5; i++) {
+                const heart = document.createElement('span');
+                heart.className = 'material-symbols-outlined click-heart text-primary-container';
+                heart.style.left = (e.clientX + (Math.random() - 0.5) * 40) + 'px';
+                heart.style.top = (e.clientY + (Math.random() - 0.5) * 40) + 'px';
+                heart.style.fontSize = (Math.random() * 15 + 10) + 'px';
+                heart.style.animationDelay = (Math.random() * 0.2) + 's';
+                heart.textContent = 'favorite';
+                heart.style.fontVariationSettings = "'FILL' 1";
+                document.body.appendChild(heart);
+                
+                setTimeout(() => heart.remove(), 1000);
+            }
+        });
+
+        // Butterfly Animation
+        const butterfly = document.getElementById('butterfly');
+        let btX = Math.random() * window.innerWidth;
+        let btY = Math.random() * window.innerHeight;
+        let targetX = Math.random() * window.innerWidth;
+        let targetY = Math.random() * window.innerHeight;
+
+        function animateButterfly() {
+            btX += (targetX - btX) * 0.02;
+            btY += (targetY - btY) * 0.02;
+
+            butterfly.style.left = btX + 'px';
+            butterfly.style.top = btY + 'px';
+
+            const angle = Math.atan2(targetY - btY, targetX - btX) * 180 / Math.PI;
+            butterfly.style.transform = `rotate(${angle + 90}deg)`;
+
+            if (Math.abs(btX - targetX) < 10 && Math.abs(btY - targetY) < 10) {
+                targetX = Math.random() * window.innerWidth;
+                targetY = Math.random() * window.innerHeight;
+            }
+
+            requestAnimationFrame(animateButterfly);
+        }
+        animateButterfly();
+
+        // Random Thoughts Footer
+        const thoughts = [
+            "I wonder if she’s smiling.",
+            "Probably thinking about her favorite snack.",
+            "She looks so pretty today, even if I haven't seen her yet.",
+            "I'm the luckiest guy on the planet.",
+            "Hope she knows how much she matters.",
+            "The world is better with her in it.",
+            "Counting down the minutes until I see her.",
+            "She's the best part of every single day."
+        ];
+        document.getElementById('random-thought').textContent = thoughts[Math.floor(Math.random() * thoughts.length)];
+
+        // Button Micro-interaction
+        const btn = document.getElementById('enter-btn');
+        btn.addEventListener('mousedown', () => btn.style.transform = 'scale(0.95)');
+        btn.addEventListener('mouseup', () => btn.style.transform = 'scale(1.05)');
+    </script>
+
+
+
+
+
+
+
+
+
+
+</body></html>
